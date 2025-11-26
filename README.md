@@ -1,2 +1,15 @@
-# cortex
-Customizable LLM firewall framework
+# Cortex LLM
+
+Customizable LLM firewall framework - programmable guardrails for AI applications.
+
+## Installation
+
+```bash
+uv add cortex-llm
+```
+
+## Usage
+
+```python
+import cortex_llm
+```
